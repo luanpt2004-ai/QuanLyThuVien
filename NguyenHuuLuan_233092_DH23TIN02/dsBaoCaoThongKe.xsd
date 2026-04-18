@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsBaoCaoThongKe" targetNamespace="http://tempuri.org/dsBaoCaoThongKe.xsd" xmlns:mstns="http://tempuri.org/dsBaoCaoThongKe.xsd" xmlns="http://tempuri.org/dsBaoCaoThongKe.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsBaoCaoThongKe" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="dsBaoCaoThongKe" msprop:Generator_DataSetName="dsBaoCaoThongKe">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dsBCTK" msprop:Generator_RowEvHandlerName="dsBCTKRowChangeEventHandler" msprop:Generator_RowDeletedName="dsBCTKRowDeleted" msprop:Generator_RowDeletingName="dsBCTKRowDeleting" msprop:Generator_RowEvArgName="dsBCTKRowChangeEvent" msprop:Generator_TablePropName="dsBCTK" msprop:Generator_RowChangedName="dsBCTKRowChanged" msprop:Generator_RowChangingName="dsBCTKRowChanging" msprop:Generator_TableClassName="dsBCTKDataTable" msprop:Generator_RowClassName="dsBCTKRow" msprop:Generator_TableVarName="tabledsBCTK" msprop:Generator_UserTableName="dsBCTK">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MABC" msprop:Generator_ColumnPropNameInRow="MABC" msprop:Generator_ColumnPropNameInTable="MABCColumn" msprop:Generator_ColumnVarNameInTable="columnMABC" msprop:Generator_UserColumnName="MABC" type="xs:string" minOccurs="0" />
+              <xs:element name="MANV" msprop:Generator_ColumnPropNameInRow="MANV" msprop:Generator_ColumnPropNameInTable="MANVColumn" msprop:Generator_ColumnVarNameInTable="columnMANV" msprop:Generator_UserColumnName="MANV" type="xs:string" minOccurs="0" />
+              <xs:element name="TENNV" msprop:Generator_ColumnPropNameInRow="TENNV" msprop:Generator_ColumnPropNameInTable="TENNVColumn" msprop:Generator_ColumnVarNameInTable="columnTENNV" msprop:Generator_UserColumnName="TENNV" type="xs:string" minOccurs="0" />
+              <xs:element name="THANG" msprop:Generator_ColumnPropNameInRow="THANG" msprop:Generator_ColumnPropNameInTable="THANGColumn" msprop:Generator_ColumnVarNameInTable="columnTHANG" msprop:Generator_UserColumnName="THANG" type="xs:int" minOccurs="0" />
+              <xs:element name="NAM" msprop:Generator_ColumnPropNameInRow="NAM" msprop:Generator_ColumnPropNameInTable="NAMColumn" msprop:Generator_ColumnVarNameInTable="columnNAM" msprop:Generator_UserColumnName="NAM" type="xs:int" minOccurs="0" />
+              <xs:element name="TONGTRA" msprop:Generator_ColumnPropNameInRow="TONGTRA" msprop:Generator_ColumnPropNameInTable="TONGTRAColumn" msprop:Generator_ColumnVarNameInTable="columnTONGTRA" msprop:Generator_UserColumnName="TONGTRA" type="xs:int" minOccurs="0" />
+              <xs:element name="TONGMUON" msprop:Generator_ColumnPropNameInRow="TONGMUON" msprop:Generator_ColumnPropNameInTable="TONGMUONColumn" msprop:Generator_ColumnVarNameInTable="columnTONGMUON" msprop:Generator_UserColumnName="TONGMUON" type="xs:int" minOccurs="0" />
+              <xs:element name="SACHDANGMUON" msprop:Generator_ColumnPropNameInRow="SACHDANGMUON" msprop:Generator_ColumnPropNameInTable="SACHDANGMUONColumn" msprop:Generator_ColumnVarNameInTable="columnSACHDANGMUON" msprop:Generator_UserColumnName="SACHDANGMUON" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

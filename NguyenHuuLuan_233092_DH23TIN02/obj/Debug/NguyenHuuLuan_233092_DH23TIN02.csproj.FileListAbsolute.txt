@@ -1,0 +1,154 @@
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\NguyenHuuLuan_233092_DH23TIN02.exe
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\NguyenHuuLuan_233092_DH23TIN02.exe.config
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\EnvDTE.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\stdole.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.MSXML.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\EnvDTE.xml
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.csproj.AssemblyReference.cache
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmBaoCaoThongKe.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmDangNhap.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmDocGia.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmMenu.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmMuonSach.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmNhanVien.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmNhatKyHeThong.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmSach.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmTaiKhoan.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmTheThuVien.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmTraSach.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.Properties.Resources.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.csproj.GenerateResource.cache
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.csproj.CoreCompileInputs.cache
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHu.D1C38427.Up2Date
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.exe
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.pdb
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\NguyenHuuLuan_233092_DH23TIN02.pdb
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmChiTietPhieuMuon.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien - Copy\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmXuatPhieuMuon.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.csproj.AssemblyReference.cache
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmBaoCaoThongKe.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmChiTietPhieuMuon.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmDangNhap.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmDocGia.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmMenu.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmMuonSach.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmNhanVien.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmNhatKyHeThong.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmSach.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmTaiKhoan.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmTheThuVien.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmTraSach.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.frmXuatPhieuMuon.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.Properties.Resources.resources
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.csproj.GenerateResource.cache
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.csproj.CoreCompileInputs.cache
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\NguyenHuuLuan_233092_DH23TIN02.exe.config
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\NguyenHuuLuan_233092_DH23TIN02.exe
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\NguyenHuuLuan_233092_DH23TIN02.pdb
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\EnvDTE.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\stdole.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\Microsoft.MSXML.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\EnvDTE.xml
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHu.D1C38427.Up2Date
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.exe
+D:\Đồ án 1-cơ\DOAN1_QLThuVien\NguyenHuuLuan_233092_DH23TIN02\obj\Debug\NguyenHuuLuan_233092_DH23TIN02.pdb
